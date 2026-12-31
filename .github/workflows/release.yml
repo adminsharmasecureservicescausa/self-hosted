@@ -1,18 +1,5 @@
 name: Release
-on:
-  workflow_dispatch:
-    inputs:
-      version:
-        description: Version to release (optional)
-        required: false
-      force:
-        description: Force a release even when there are release-blockers (optional)
-        required: false
-  schedule:
-    # We want the release to be at 10 or 11am Pacific Time
-    # We also make this an hour after all others such as Sentry,
-    # Snuba, and Relay to make sure their releases finish.
-    - cron: "0 18 15 * *"
+on: workflow_dispatch
 jobs:
   release:
     if: github.repository_owner == 'getsentry'
