@@ -1,7 +1,5 @@
 name: Issue Status Helper
-on:
-  issues:
-    types: [labeled]
+on: workflow_dispatch
 jobs:
   ensure_one_status:
     runs-on: ubuntu-latest
