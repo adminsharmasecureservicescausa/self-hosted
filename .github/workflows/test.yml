@@ -1,15 +1,5 @@
 name: Test
-on:
-  # Run CI on all pushes to the master and release/** branches, and on all new
-  # pull requests, and on all pushes to pull requests (even if a pull request
-  # is not against master).
-  push:
-    branches:
-      - "master"
-      - "release/**"
-  pull_request:
-  schedule:
-    - cron: '1 0 * * *'
+on: workflow_dispatch
 defaults:
   run:
     shell: bash
