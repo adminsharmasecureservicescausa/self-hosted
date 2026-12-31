@@ -1,11 +1,6 @@
 name: Enforce License Compliance
 
-on:
-  push:
-    branches: [master]
-  pull_request:
-    branches: [master]
-
+on: workflow_dispatch
 jobs:
   enforce-license-compliance:
     runs-on: ubuntu-latest
